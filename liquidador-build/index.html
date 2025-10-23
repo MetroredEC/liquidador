@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#135EA7" />
+    <link rel="icon" type="image/png" href="./public/logo.png" />
+    <link rel="apple-touch-icon" href="./public/512x512bb.jpg" />
+    <title>Metrored – Liquidador</title>
+    <style>
+      #boot{min-height:100vh;display:flex;gap:10px;align-items:center;justify-content:center;color:#135EA7;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+      .sp{width:26px;height:26px;border:3px solid #e5e7eb;border-top-color:#00B7D3;border-radius:50%;animation:spin .8s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+    </style>
+  </head>
+  <body class="bg-grayLight text-gray">
+    <div id="root">
+      <div id="boot"><div class="sp" aria-hidden="true"></div><span>Cargando aplicación…</span></div>
+      <noscript>Activa JavaScript para usar esta aplicación.</noscript>
+    </div>
+    <script type="module" src="./src/main.jsx"></script>
+  </body>
+</html>
