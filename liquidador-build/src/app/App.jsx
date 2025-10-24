@@ -1,5 +1,5 @@
 import React from 'react'
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Sidebar from '../components/Sidebar'
 import Dashboard from '../features/Dashboard'
@@ -8,6 +8,7 @@ import ReconcilePage from '../features/reconcile/ReconcilePage'
 import ExportPage from '../features/exports/ExportPage'
 import ReportsPage from '../features/reports/ReportsPage'
 import AuditPage from '../features/audit/AuditPage'
+import NotFound from '../components/NotFound'
 
 const App = () => {
   return (
@@ -23,7 +24,7 @@ const App = () => {
             <Route path="/exports" element={<ExportPage />} />
             <Route path="/reports" element={<ReportsPage />} />
             <Route path="/audit" element={<AuditPage />} />
-            <Route path="*" element={<Navigate to="/" replace />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
       </div>
